@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Gilda+Display&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Gilda+Display&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <!-- Topbar -->
+    <div class="topbar">
+      <div class="topbar-left">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone"
+          viewBox="0 0 16 16">
+          <path
+            d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+
+        </svg>
+        <span><i class="bi bi-telephone mt-2"></i> Talk with us: +202-555-0167</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope"
+          viewBox="0 0 16 16">
+          <path
+            d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+        </svg>
+        <span><i class="bi bi-envelope mt-2"></i>contact@Daacs.com</span>
+      </div>
+      <div class="topbar-right">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-calendar-week"
+          viewBox="0 0 16 16">
+          <path
+            d="M11 6.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm-3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm-5 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z" />
+          <path
+            d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
+        </svg>
+        <span><i class="bi bi-calendar-week mt-2"></i> Mon - Fri 8:00 - 18:00 / Sunday 8:00 - 14:00</span>
+      </div>
+    </div>
+
+    <div class="nav">
+      <div class="nav-left">
+        <i class="fa-solid fa-wheelchair"></i>
+        <div class="brand-text">
+          <h1>DAACS</h1>
+          <p>WE ARE SINCE 1988</p>
+        </div>
+      </div>
+
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <ul class="nav-links me-5" id="navLinks">
+        <li><a href="index.html" id="active">Home </a></li>
+        <li><a href="About.html">About</a></li>
+        <li class="dropdown"><a href="#" class="dropbtn">Services <i class="fas fa-angle-down"></i>
+          <div id="dropdown-content">
+            <a href="#">Physical Activites</a>
+            <a href="#">Disability Housing Plan</a>
+            <a href="#">Allied Healthcare</a>
+            <a href="#">Community Nursing</a>
+            <a href="#">Domestic Assistance</a>
+            <a href="#">Disability Old Care</a>
+          </div>
+          </a></li>
+        <li class="dropdown"><a href="#" class="dropbtn">Pages <i class="fas fa-angle-down"></i>
+          <div id="dropdown-content">
+            <a href="#">Team Details</a>
+            <a href="#">Our Services</a>
+            <a href="#">About Us</a>
+            <a href="#">Potfolio</a>
+          </div>
+          </a></li>
+        <li><a href="Blog.html">Blog </a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search search"
+          viewBox="0 0 16 16">
+          <path
+            d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+        </svg>
+        <i class="bi bi-search cursor-pointer"></i>
+        <a href="#" class="explore-btn">
+          Explore More <i class="bi bi-arrow-right"></i> <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+            fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+            <path fill-rule="evenodd"
+              d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
+          </svg></a>
+      </div>
+    </div>
+
+  </header>
+
+
+  <main>
+    <!-- hero sectiion -->
+
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>Help Disabled Individuals Thrive.</h1>
+        <p>Assist individuals facing disabilities by services and resources inclusion.</p>
+        <button>Explore more</button>
+      </div>
+      <div class="hero-image"></div>
+    </section>
+
+
+    <!-- about section -->
+
+    <section class="about-section">
+      <div class="about-container">
+        <div class="about-text">
+          <h5>KNOW ABOUT WITH US</h5>
+          <h2>Exploring NDIS Provider Options in Sydney</h2>
+          <p>
+            There Are Many Variations Of Passages Of Available But Simply Free Text Available In The Market Sit Amed
+            Majority Alteration In Some Form,
+            By Humour Simply Free Text Available In The Market Sit Amed Majority
+          </p>
+          <ul>
+            <li><i class="fa-solid fa-check  me-2"></i>NDIS And Bushfire And Emergency Support</li>
+            <li><i class="fa-solid fa-check  me-2"></i>Compliance And Enforcement Actions</li>
+            <li><i class="fa-solid fa-check  me-2"></i>Becoming A Registered Provider Today</li>
+          </ul>
+          <div class="about-actions">
+            <button>Discover More →</button>
+          </div>
+        </div>
+        <!-- Right Images -->
+        <div class="about-images">
+          <div class="top-images">
+            <img src="./images/about-1-1.jpg" alt="Person with controller" />
+            <div class="stat-box">
+              <h3>20k+</h3>
+              <p>Disability People</p>
+            </div>
+          </div>
+          <div class="tall-image">
+            <img src="./images/about-1-2.jpg" alt="Person in wheelchair with caregiver" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature section -->
+
+    <section class="feature-section">
+      <div class="container">
+        <div class="feature-content">
+          <div class="left-feature-content">
+            <h5>Explore Feature With Us</h5>
+            <h2>Rapid & Dependable Offerings from Our Caring Company</h2>
+          </div>
+          <div class="desc">The sun was beginning its descent, casting long shadows across the fields. A gentle breeze
+            carried the sweet scent of wildflowers.</div>
+        </div>
+
+        <div class="feature-cards">
+          <div class="feature-card">
+            <img src="./images/choice.png" alt="Icon">
+            <h4>Choice Free & Control</h4>
+          </div>
+          <div class="feature-card">
+            <img src="./images/community.png" alt="Icon">
+            <h4>Community & Support</h4>
+          </div>
+          <div class="feature-card">
+            <img src="./images/care.png" alt="Icon">
+            <h4>Personal Care & Growth</h4>
+          </div>
+          <div class="feature-card">
+            <img src="./images/participants.png" alt="Icon">
+            <h4>Participant <br> Focus</h4>
+          </div>
+          <div class="feature-card">
+            <img src="./images/plan.png" alt="Icon">
+            <h4>Creating Your <br> Plan</h4>
+          </div>
+        </div>
+
+        <div class="guide-section">
+          <p>The Official Guide To Living, Working, Visiting And Investing In The Area<button>All Services</button></p>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Our services -->
+
+
+    <section class="services-section container">
+      <div class="services-header">
+        <h2>Our Service</h2>
+        <p>We excel in providing top-tier homecare services ensuring the highest quality care for our clients'
+          well-being and comfort.</p>
+      </div>
+
+      <div class="services-cards">
+        <!-- Card 1 -->
+        <div class="service-card">
+          <div class="card-icon">
+            <img src="./images/Health.svg" alt="Health">
+          </div>
+          <div class="card-title">Health Assistance</div>
+          <div class="card-text">Stay hydrated eat nutritious foods regularly and mental support.</div>
+          <button class="card-arrow mt-4">Read More →</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card">
+          <div class="card-icon">
+            <img src="./images/Home-Care.svg" alt="Home-care">
+          </div>
+          <div class="card-title">Home Care</div>
+          <div class="card-text">Stay hydrated eat nutritious foods regularly and mental support.</div>
+          <button class="card-arrow">Read More →</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card">
+          <div class="card-icon">
+            <img src="./images/shield.svg" alt="Shield">
+          </div>
+          <div class="card-title">Health Guarantee</div>
+          <div class="card-text">Stay hydrated eat nutritious foods regularly and mental support.</div>
+          <button class="card-arrow">Read More →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-inquiry">
+      <div class="overlay">
+        <div class="content">
+          <h1>Any Inquiry? Contact Us As Needed.</h1>
+          <a href="#contact" class="contact-btn">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+
+
+    <div class="container">
+      <div class="portfolio-section">
+        <div class="portfolio-label">PORTFOLIO</div>
+        <h2 class="portfolio-title">Our Creative Work</h2>
+      </div>
+
+      <div class="slider-container">
+        <div class="slider">
+          <div class="slide">
+            <img src="./images/potfolio-img-I.png" alt="Portfolio Image 1">
+          </div>
+          <div class="slide">
+            <img src="./images/potfolio-img-I.png" alt="Portfolio Image 2">
+          </div>
+          <div class="slide active">
+            <img src="./images/potfolio-img-I.png" alt="Portfolio Image 3">
+          </div>
+          <div class="slide">
+            <img src="./images/potfolio-img-I.png" alt="Portfolio Image 4">
+          </div>
+          <div class="slide">
+            <img src="./images/potfolio-img-I.png" alt="Portfolio Image 5">
+          </div>
+          <div class="slide">
+            <img src="./images/potfolio-img-I.png" alt="Portfolio Image 6">
+          </div>
+          <div class="slide">
+            <img src="./images/potfolio-img-I.png" alt="Portfolio Image 7">
+          </div>
+          <div class="slide">
+            <img src="./images/potfolio-img-I.png" alt="Portfolio Image 8">
+          </div>
+        </div>
+
+        <button class="slider-nav prev">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+          </svg>
+        </button>
+        <button class="slider-nav next">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Blog section  -->
+
+    <section class="blog-section">
+      <div class="container">
+        <p class="blog-subtitle">Explore Services With Us</p>
+        <h2 class="blog-title">
+          Discover the most recent updates, <br />
+          stories, and insights
+        </h2>
+        <a href="#" class="view-all-btn">View All Blog <i class="fas fa-arrow-right ms-2"></i></a>
+
+        <div class="blog-row">
+          <!-- Card 1 -->
+          <div class="blog-card">
+            <div class="card-image">
+              <img src="./images/blog-2-1.jpg" alt="Employment" />
+              <span class="tag employment">EMPLOYMENT</span>
+            </div>
+            <div class="blog-content">
+              <div class="meta">
+                <span><i class="fas fa-calendar-alt me-2"></i> 01 October 2024</span>
+                <span><i class="fas fa-comment-alt me-2"></i> 2 Comments</span>
+              </div>
+              <h3 class="blog-heading">The Role of the NDIS in Disability Support</h3>
+              <div class="author">
+                <img src="./images/blog-author-1.jpg" alt="Author" />
+                <span>By: Daacs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="blog-card">
+            <div class="card-image">
+              <img src="./images/blog-2-2.jpg" alt="Services" />
+              <span class="tag services">SERVICES</span>
+            </div>
+            <div class="blog-content">
+              <div class="meta">
+                <span><i class="fas fa-calendar-alt me-2"></i> 02 October 2024</span>
+                <span><i class="fas fa-comment-alt me-2"></i> 2 Comments</span>
+              </div>
+              <h3 class="blog-heading">A Guide to Support and Independence</h3>
+              <div class="author">
+                <img src="./images/blog-author-2.jpg" alt="Author" />
+                <span>By: Daacs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="contact-section">
+          <h2>Get in touch!</h2>
+          <h2>We'll respond ASAP.</h2>
+        </div>
+        <div class="email-form">
+          <input type="email" placeholder="example@gmail.com">
+          <button type="submit">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-about">
+          <div class="logo-container">
+            <div class="ft-logo">
+              <i class="fa-solid fa-wheelchair text-white"></i>
+              <div class="logo-text">
+                <h3 class="text-white">DaaCs</h3>
+                <span>WE ARE SINCE 1988</span>
+              </div>
+            </div>
+          </div>
+          <p class="about-text">
+            The world's first and largest digital<br>
+            NDIS Organization & Non - Profit<br>
+            Helping Funds
+          </p>
+          <div class="social-icons">
+            <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Services Req</h3>
+            <ul>
+              <li><a href="#">Physical Activities</a></li>
+              <li><a href="#">Disability Housing plan</a></li>
+              <li><a href="#">Allied Healthcare</a></li>
+              <li><a href="#">Community Nursing</a></li>
+              <li><a href="#">Domestic Assistance</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Useful Links</h3>
+            <ul>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Services details</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Faq Page</a></li>
+              <li><a href="#">Gallery</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Lasted News</h3>
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fa-solid fa-location-dot location-icon"></i>
+                <p>86 Road Broklyn Street,<br>600 New York, USA</p>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-envelope email-icon"></i>
+                <p>Needhelp@Daacs.Com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© Copyright 2025 by Daacs</p>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+<script src="./js/script.js"></script>
+
+</html>
